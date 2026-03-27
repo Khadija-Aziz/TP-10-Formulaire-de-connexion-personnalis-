@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Espace Administrateur</title>
+    <style>
+
+        body {
+            background-color: #101026;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .content-card {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid rgba(209, 196, 233, 0.2);
+            text-align: center;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        h2 {
+            color: #d1c4e9; /* Titre mauve clair */
+            margin-top: 0;
+        }
+
+        p {
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        /* Style pour le bouton de déconnexion (Mauve foncé) */
+        .logout-form button {
+            background-color: #7e22ce; /* Mauve foncé du bouton */
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .logout-form button:hover {
+            background-color: #9333ea;
+        }
+    </style>
+</head>
+<body>
+
+<div class="content-card">
+    <h2>Espace Administrateur</h2>
+    <p>Section réservée aux utilisateurs ayant le rôle ADMIN.</p>
+
+    <form th:action="@{/logout}" method="post" class="logout-form">
+        <button type="submit">Déconnexion</button>
+    </form>
+</div>
+
+</body>
+</html>
